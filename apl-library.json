@@ -1,0 +1,20 @@
+{
+  "name": "taskgroup",
+  "package": "taskgroup",
+  "version": "1.0.0",
+  "title": "مكتبة taskgroup — مكتبة taskgroup للغة APL للغة APL",
+  "description": "مكتبة taskgroup للغة APL. كلمات عربية للغة APL تلف حزمة taskgroup.",
+  "entry": "taskgroup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "taskgroup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "taskgroup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-taskgroup"
+}
