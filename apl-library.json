@@ -3,7 +3,7 @@
  "package": "taskgroup",
  "version": "1.0.0",
  "title": "مكتبة taskgroup للغة APL",
- "description": "مكتبة taskgroup للغة APL. كلمات عربية للغة APL تلف حزمة taskgroup.",
+ "description": "نسخة احتياطية لمجموعات مهام asyncio بأسماء عربية: المهام والمهل.",
  "entry": "taskgroup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
